@@ -4,6 +4,7 @@ title: "SDG 15.3.1 sensitivity analysis — Oum El Bouaghi and Saïda (Algeria)"
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/ganamohammed-ai/SDG1531-sensitivity-Algeria"
+doi: "10.5281/zenodo.24021448"
 authors:
   - family-names: Gana
     given-names: Mohamed
@@ -21,7 +22,7 @@ authors:
 keywords: [SDG 15.3.1, land degradation, land productivity dynamics, rainfall adjustment, sensitivity analysis, Algeria]
 references:
   - type: dataset
-    title: "Data for: How much does the analyst decide? Sensitivity of the SDG 15.3.1 land degradation indicator to rainfall adjustment and design choices in two semi-arid Algerian provinces"
+    title: "Data for: Analyst choices dominate satellite-derived land degradation estimates: a full-factorial sensitivity analysis and open workflow for SDG 15.3.1"
     authors:
       - family-names: Gana
         given-names: Mohamed
@@ -32,8 +33,8 @@ references:
     doi: "10.5281/zenodo.24020296"
 preferred-citation:
   type: article
-  title: "How much does the analyst decide? Sensitivity of the SDG 15.3.1 land degradation indicator to rainfall adjustment and design choices in two semi-arid Algerian provinces"
-  journal: "Arid Land Research and Management"
+  title: "Analyst choices dominate satellite-derived land degradation estimates: a full-factorial sensitivity analysis and open workflow for SDG 15.3.1"
+  notes: "Manuscript under review."
   authors:
     - family-names: Gana
       given-names: Mohamed
